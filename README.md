@@ -44,32 +44,35 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
- 
+
+ <img width="900" height="500" alt="Screenshot 2026-12-09 132435" src="https://github.com/user-attachments/assets/155d256c-d328-46b8-9a27-c32e9a73275a" />
 
 
 b.  KCL:
  
+<img width="900" height="500" alt="Screenshot 2026-12-09 132456" src="https://github.com/user-attachments/assets/ea86ea59-3505-4d52-8289-a5c5ec7f0e79" />
 
 Calculation:
 
 a.   KVL:
  
+<img width="500" height="900" alt="WhatsApp Image 2026-12-09 at 1 28 56 PM" src="https://github.com/user-attachments/assets/5d5eab36-925d-41c0-8a00-853a8fd02be9" />
 
 
 b.  KCL:
 
-
+<img width="500" height="900" alt="WhatsApp Image 2026-12-09 at 1 31 30 PM" src="https://github.com/user-attachments/assets/1a539819-5eb2-4fef-8459-2308a298c43c" />
 
 
 Tabulation:
 
 a.   KVL:
  
-
+<img width="500" height="900" alt="WhatsApp Image 2026-12-09 at 1 35 21 PM" src="https://github.com/user-attachments/assets/1387e6d6-d5d5-433f-8089-9638a6ffa405" />
 
 b.  KCL:
 
-
+<img width="500" height="900" alt="WhatsApp Image 2026-12-09 at 1 35 20 PM" src="https://github.com/user-attachments/assets/3ee08616-1368-4368-b318-8a200328831f" />
 
 RESULT:
 
